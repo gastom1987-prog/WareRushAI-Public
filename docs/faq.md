@@ -2,43 +2,43 @@
 
 ## What is WareRushAI?
 
-WareRushAI is an inventory and sales-channel workflow for merchants who handle overstock, returned goods, and recommerce products. It aims to bring product intake, product data preparation, stock management, and connected sales workflows together.
+AI inventory and multichannel selling software for small and medium businesses, web shops and resellers. A photo or barcode becomes a priced product that is listed on your web shop, marketplaces and in your store.
 
 ## Who is WareRushAI for?
 
-It is designed for small businesses and merchant teams that process overstock or returned goods and sell products through webshops, marketplaces, or physical stores.
+Merchants and resellers selling through a web shop, marketplaces or a store, with any range. It is especially strong with fast-changing stock (new goods, outlet, overstock, returns), but it is not limited to it.
 
 ## How does WareRushAI use AI?
 
-AI assists with product identification and suggestions, including preparation of product information for sales channels. Merchants review and approve important decisions and supply details that need physical verification.
+AI identifies the product, enriches its data, prepares the photo and proposes a market price backed by sources. The merchant approves every step; a manual price always wins, and costs per product are capped.
 
-## Which marketplaces are listed?
+## Which channels are live today?
 
-The official integrations page lists Allegro, eMAG, Amazon, eBay, Alza, Temu, and Pepita. See https://warerushai.com/integrations for the current service-specific descriptions.
+Shopify (two-way), Allegro (PL, HU), eMAG (HU), and the Árukereső, Árgép, Pepita and Google Shopping feeds. Further web-shop engines, marketplaces, carriers, external warehouses and invoicing tools are built and in beta. See [integrations](integrations.md) and https://warerushai.com/integrations.
 
-## Which webshops are listed?
+## Which invoicing services are supported?
 
-The official integrations page lists Shopify, WooCommerce, UNAS, and Shoprenter. See https://warerushai.com/integrations for the current details.
-
-## Which price-comparison services are listed?
-
-The official page lists Árukereső, Árgép, and Google Shopping.
-
-## Which invoicing services are listed?
-
-The official page lists Számlázz.hu and Billingo.
+Számlázz.hu and Billingo are live; further invoicing tools are in beta.
 
 ## Can WareRushAI support store and warehouse operations?
 
-The official page describes a tablet-based POS, SAM4S online cash-register integration, label printing, and barcode-based mobile warehouse work. Refer to the product website for current details.
+Yes: barcode-based mobile warehouse work, locations, stocktaking, product and shelf label printing, and the B2B partner catalogue. A point of sale is under development.
 
 ## Can I connect ChatGPT or Claude?
 
-The integrations page describes a WareRushAI connector for ChatGPT and Claude, subject to secure sign-in and user permission. Check the official page for current details and supported actions.
+Yes. A read-only MCP connector with secure sign-in (OAuth 2.1) lets ChatGPT, Claude and other MCP assistants answer questions about your stock, products and orders. See [mcp-connector.md](mcp-connector.md).
 
-## Can I request another integration?
+## Is there a public API?
 
-The official site invites requests for systems with an official API, including ERP systems, local carriers, and custom webshops. Contact api@warerushai.com.
+A read-only REST API is built and switched off for now. Contact api@warerushai.com for integration requests.
+
+## What does it cost?
+
+Starter, Business and Pro: EUR or USD 49, 99 and 199 per month, with a 14-day card-free trial. See https://warerushai.com/pricing.
+
+## What is the partner invitation?
+
+An invited partner gets their own workspace and permanently free B2B buying access; what they buy goes into their own stock.
 
 ## Where can I find the latest information?
 
@@ -46,3 +46,4 @@ The official site invites requests for systems with an official API, including E
 - Features: https://warerushai.com/features
 - Integrations: https://warerushai.com/integrations
 - App: https://app.warerushai.com
+- First customer: https://rebase.hu
