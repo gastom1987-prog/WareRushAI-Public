@@ -15,7 +15,7 @@ WareRushAI is a cloud-based inventory, stock and sales system for small and medi
 
 | | |
 | --- | --- |
-| **500+ integrations** | 137 marketplaces · 36 web-shop engines · 56 invoicing providers · 76 Grade-A couriers · 10+ fulfillment / 3PL partners · 33+ price-comparison and catalogue feeds |
+| **600+ integrations** | 137 marketplaces · 36 web-shop engines · 56 invoicing providers · 76 Grade-A couriers · 10+ fulfillment / 3PL partners · 33+ price-comparison and catalogue feeds |
 | **18 languages** | Native interface, product texts and localized pricing |
 | **213 built-in categories** | Ready-made category structure with marketplace field mapping |
 | **~40 seconds** | From scan to a finished, priced product listing |
