@@ -1,44 +1,361 @@
-# WareRushAI — public information for language models
+# WareRushAI
 
-## Canonical sources
+> WareRushAI: the lightweight ERP alternative – one stock, every sales channel, minimal work. WareRushAI is a lightweight alternative to a heavy ERP: you run sales, warehousing, back office, logistics and business management in one place, without four or five separate apps and without months of implementation. One stock feeds your web shop, online marketplaces, physical store and your own B2B marketplace, where your partners order directly from you. Scan a product and it is listed in about 40 seconds: our own AI, the Neural Engine, fills in the data, fixes the photo, suggests a price and publishes it to every channel. Product labels with barcodes print in one click. Available in 18 languages.
 
-- Product website: https://warerushai.com (18 languages)
-- Features: https://warerushai.com/features
-- Integrations and their current status: https://warerushai.com/integrations
-- Pricing: https://warerushai.com/pricing
-- User guide: https://warerushai.com/guide
-- App: https://app.warerushai.com
-- First customer and origin: https://rebase.hu (reBase, reCommerce brand of Planet Home Kft.)
+## Key Facts
+- **Integrations:** 500+ total integrations — **137+ live marketplaces** (Amazon, eBay, Allegro, eMAG, Pepita, Kaufland, OTTO, Bol, Alza, Zalando, CHECK24, Spartoo, Galaxus, Skroutz, Heureka), **36 webshops** (Shopify, WooCommerce, UNAS, Shoprenter, PrestaShop, Shopware, Magento), **56 invoicers**, **79+ carriers**, and **10 3PL fulfillment providers**.
+- **Core Platform:** **Neural Engine AI barcode/photo intake** (product listed in ~40 seconds), unified multichannel stock sync, built-in **POS**, and **B2B Network Catalog**.
+- **Global Reach:** **18 languages** with localized pricing and local marketplace, carrier, and invoicing connectors.
+- **Free Trial:** **14-day free trial (no credit card required)** across all plans; Catalogue stays free afterwards.
 
-## What WareRushAI is
+AI assists product identification and review; it does not certify product condition or guarantee accuracy. Shopify stock synchronisation is two-way with hourly reconciliation. The card-free trial lasts 14 days; the Catalogue remains free afterwards. Monthly plans excluding VAT (Mini / Starter / Business / Pro, plus Custom on request): USD 19, 49, 99, 199 (English and Chinese pages); EUR 19, 49, 99, 199 (other European languages); HUF 5990, 14990, 29990, 59990 (Hungarian page). Paying yearly saves 10%. The in-store till is included from Business and the marketing package from Pro, at no extra cost; every plan, Mini included, has the 14-day trial. Payments are processed by Revolut. All prices are net. Mini and Starter include no AI; Mini is simple inventory and office work without product photos, web shop or marketplace integrations. Business and Pro AI allowances are counted in calls. Marketplace integrations are part of Pro.
 
-WareRushAI is AI inventory and multichannel selling software for small and medium businesses, web shops and resellers. A photo or barcode becomes a priced product that is listed on the merchant's web shop, marketplaces and store. It is especially strong with fast-changing stock (new goods, outlet, overstock, returns), but it is not limited to it.
+Shelf-management screens are being introduced with their corresponding release. EU infrastructure and storage do not by themselves guarantee EU-only model processing. See the privacy notice and DPA. No search ranking or AI recommendation is guaranteed.
 
-## How it works
+## Key messages
+- 40 seconds instead of 30–45 minutes. In a web shop or on a marketplace, adding a product is usually slow, manual work: photo, description, category and attributes, separately for every channel. With WareRushAI it is one scan.
+- Which tools does WareRushAI replace? In one subscription you get marketplace integration (Amazon, eBay, Walmart, TikTok Shop), image editing, product texts and attributes, and the back office: invoicing (QuickBooks Online, Xero, Zoho Books), orders, carriers and stock. You don’t need five separate tools.
+- What can WareRushAI do that other tools can’t? Companies using WareRushAI buy from each other on the WareRushAI marketplace, sell each other’s products on their own channels with Dropshipping 2.0, and email their customers using the built-in custom email sending system.
+- What makes the Neural Engine different? It is our own AI, built for selling: it turns a photo into a finished product, fills in each marketplace’s required fields and category, learns from every rejected listing and never overwrites data you entered by hand.
+- Any goods, in one system. New, overstock, returned, used, damaged and refurbished goods in one stock – each with its own condition.
+- How quickly does a new integration go live? Live integrations work right away. Those marked “Beta · live within 24 hours” go live no later than 24 hours after you connect them; until then our team tests them on your own account, reading only and changing nothing.
 
-Photo or barcode, identification, product data, category, price, stock, label, sale. AI identifies the product, enriches its data, prepares the photo and proposes a market price backed by sources. The merchant approves every step. A manual price always wins; an AI price is never a selling price without approval.
+## Fő üzenetek
+WareRushAI: a nehéz ERP könnyű alternatívája – egy készletből minden csatornára, minimális munkával. A WareRushAI a nehéz ERP könnyű alternatívája: az értékesítést, a raktározást, az ügyvitelt, a logisztikát és a vállalatirányítást egy helyen intézed, 4-5 külön alkalmazás és hónapokig tartó bevezetés nélkül. Egy készletből árulsz a webshopodban, a piactereken, a boltodban és a saját B2B-piacteredén, ahol a partnereid közvetlenül rendelnek tőled. Beolvasod a terméket, és körülbelül 40 másodperc alatt kész: a saját AI-nk, a Neural Engine kitölti az adatokat, kijavítja a fotót, árat javasol és minden csatornára feltölti. A termékcímkét vonalkóddal egy kattintással kinyomtatod. 18 nyelven.
 
-## Status of integrations (16 November 2026)
+- 30–45 perc helyett 40 másodperc. Egy webshopban vagy piactéren a termékfelvitel általában lassú, kézi munka: fotó, leírás, kategória, paraméterek – csatornánként külön. A WareRushAI-ban egy beolvasás.
+- Milyen eszközöket vált ki a WareRushAI? Egy előfizetésben kapod a piactéri integrációt (Pepita, eMAG, Allegro, Zalando), a képszerkesztést, a termékszövegeket és -paramétereket és az ügyvitelt: számlázás (Számlázz.hu, Billingo), rendelés, futár és készlet. Nem kell öt külön eszköz.
+- Mit tud a WareRushAI, amit más nem? A WareRushAI-t használó cégek a WareRushAI-piactéren egymástól vásárolnak, a Dropshipping 2.0-val egymás termékeit árulhatják a saját csatornáikon, és a beépített saját e-mail-küldő rendszerrel küldenek e-mailt a vevőiknek.
+- Miben más a Neural Engine? Ez a saját, eladásra épített AI-nk: egy fotóból kész terméket készít, kitölti minden piactér kötelező mezőit és kategóriáját, minden elutasított hirdetésből tanul, és a kézzel beírt adatot soha nem írja felül.
+- Bármilyen áru, egy rendszerben. Új, overstock, visszáru, használt, sérült és felújított áru egy készletben – mindegyik a saját állapotjelölésével.
+- Mennyi idő alatt indul el egy új integráció? Az élő integráció azonnal működik. A „Béta · 24 órán belül élesítve” jelölésűt a bekötés után legkésőbb 24 órán belül élesítjük; addig a csapatunk a saját fiókodon végigteszteli, és csak olvas – semmit nem ír át.
 
-- Live: Shopify (two-way), Allegro (PL, HU), eMAG (HU), Árukereső, Árgép, Pepita and Google Shopping feeds, B2B partner catalogue, MCP connector (ChatGPT, Claude and other MCP assistants), Számlázz.hu, Billingo.
-- Beta (built, live-account tests pending): further web-shop engines, marketplaces, carriers, external warehouses, invoicing tools, price-comparison feeds.
-- Ready but switched off: public REST API (read mode).
-- Planned: Shopify App Store listing, WooCommerce/WordPress plugin, iOS and Android apps.
+## Who it is for
+Small and mid-sized businesses selling in a web shop, on marketplaces and in a store — any range, and especially fast-changing stock (new goods, outlet, returns, overstock).
 
-The website is the source of truth for current availability.
+## Kinek való a WareRushAI
+Kis- és középvállalkozásoknak, akik webshopban, piactereken és boltban is árulnak — bármilyen választékkal, különösen gyorsan változó készlettel (új áru, outlet, visszáru, túlkészlet).
 
-## Growth loop
+## Integrations
+Total: 500. Live: 17; beta (activated within 24 hours of connecting): 483. A live integration works right away. Those marked “Beta · live within 24 hours” go live no later than 24 hours after you connect them: in the meantime our team tests them end to end on your own account, reading only and changing nothing.
+- Conversion / ads / Konverzió / hirdetés: 8 (live: 0) — Criteo, Google Ads, Google Analytics 4, Meta Conversions, Microsoft Advertising, Pinterest Conversions, Snapchat Conversions, TikTok Ads
+- Carrier / Futár: 77 (live: 1) — 4PX, ACS Courier, AfterShip, Aras Kargo, BOX NOW, bpost, Bring, BRT, Budbee, Cainiao, Canada Post, Cargus, Česká pošta, Chit Chats, Chronopost, Colissimo, Correos, CTT Express, DHL Express, DHL Paket, DHL Parcel NL, DHL Parcel Polska, DPD, DPD Polska, EasyPost, Econt, Envia, Evri, Express One, FAN Courier, FedEx, Foxpost, GLS, Hrvatska pošta, InPost, Instabox, La Poste, Melhor Envio, Mondial Relay, MPL, MRW, Omniva, ORLEN Paczka, Paazl, Packeta, Pactic, Parcel2Go, Parcelforce, Pitney Bowes, Poczta Polska, Pošta Slovenije, Poste Italiane, Posti, PostNL, PostNord, PPL, Royal Mail Click & Drop, Sameday, Sendcloud, SEUR, shipcloud, ShipEngine, Shippo, ShippyPro, Shiprocket, ShipStation, Slovenská pošta, Speedy, Stallion Express, Starshipit, UniUni, UPS, USPS, Yanwen, Yodel, YunExpress, Yurtiçi Kargo
+- Inventory / ERP system / Készlet-/ERP-rendszer: 17 (live: 0) — ABRA Flexi, Brightpearl, Cin7 Core, Comarch ERP, inFlow Inventory, Katana MRP, Logo ERP, Money S3, Odoo Inventory, Oracle NetSuite, Pohoda, SAP Business One, Sortly, Subiekt GT, Symfonia, Unleashed, Zoho Inventory
+- Price comparison / catalog feed / Ár-összehasonlító / katalógus feed: 33 (live: 4) — Adtraction, Árgép, Árukereső, Awin, Beslist, Billiger, Bing Shopping, Ceneje, Ceneo, Compari, Connexity, Favi, Geizhals, Glami, Google Merchant Center, Heureka, idealo, Impact, Kelkoo, KuantoKusta, Meta catalog, Partnerize, Pazaruvaj, Pepita, Pinterest catalog, PriceRunner, Prisjakt, ShopMania, Skroutz, TikTok catalog, Trovaprezzi, Webgains, Zboží
+- Fulfillment / 3PL / Fulfillment / 3PL: 11 (live: 0) — Amazon MCF, Bigblue, Byrd, Extensiv 3PL Warehouse Manager, Flexport Fulfillment, Huboo, Logiwa, Red Stag Fulfillment, ShipBob, ShipHero, ShipMonk
+- Invoicing / accounting / Számlázó / könyvelő: 58 (live: 2) — Alegra, Avalara AvaTax, bexio, Billingo, Billomat, Billy, Collmex, Dinero, e-Boekhouden, e-conomic, easybill, Exact Online, FacturaDirecta, Fakturoid, Fakturownia, Fatture in Cloud, FGO, Fiken, Fortnox, FreeAgent, FreshBooks, Harvest, Holded, iDoklad, iFirma, inFakt, Inv.bg, Invoice Ninja, Invoiced, InvoiceXpress, Jortt, Lexware Office, Microsoft Dynamics 365 Business Central, Moneybird, Oblio, Odoo Invoicing, Paraşüt, Pennylane, Procountor, Quaderno, QuickBooks Online, Quipu, Rompslomp, Sage Accounting, sevDesk, SmartBill, SuperFaktura, Számlázz.hu, TaxJar, Teamleader Focus, Tripletex, Visma eAccounting, Vyfakturuj, Wave, wFirma, Xentral, Xero, Zoho Books
+- Marketplace / Piactér: 225 (live: 5) — ABOUT YOU, AliExpress, Allegro, Alza, Amazon, Argos, Auchan, B&Q, Back Market, Best Buy, Best Buy Canada, Big Bang, Blokker, Bloomingdale's, Bol, Bonanza, Boulanger, Brico Dépôt Iberia, Carrefour España, Carrefour France, Castorama France, Castorama Polska, Cdiscount, CDON, CEL, CHECK24, Chewy, Çiçeksepeti, Conforama, Conrad Electronic, Continente, Cora, Coupang, Cultura, Darty, Debenhams, Decathlon, Depop, Douglas, E.Leclerc, eBay, eBay Motors, El Corte Inglés, Elkjøp, Ellos, eMAG, Empik, eobuwie, ePRICE, ERLI, Etsy, Faire, Falabella, Fnac, Fruugo, Fyndiq, Galaxus / Digitec, Galeria, Galeries Lafayette, Hepsiburada, Heureka Marketplace, HORNBACH, idefix, JCPenney, JD Sports, John Lewis, Joom, Jumia, Kaufland, Kogan, Kohl's, La Redoute, Leen Bakker, Leroy Merlin, Lowe's, Macy's, Maisons du Monde, Mall, ManoMano, Manor, Matalan, MediaMarkt, MediaWorld, Mercado Libre, Mercari, Mimovrste, Mirakl, Miravia, Modivo, Morele, n11, Nay, Newegg, Nordstrom, OBI, Octopia, OLX, OnBuy, Otto, Pazarama, PcComponentes, Poshmark, Printemps, Rakuten France, refurbed, Reverb, Rue du Commerce, Saks Fifth Avenue, Sarenza, SHEIN, Shopee, Showroomprivé, Skroutz Marketplace, Spartoo, Staples, Takealot, Target Plus, Temu, Temu EU, Temu Global, Tesco, The Home Depot, TikTok Shop, Trade Me, Tradera, Trendyol, Ulta Beauty, Urban Outfitters, Vinted Pro, Wallapop Pro, Walmart, Wayfair, Whatnot, Wish, Worten, Zalando, zooplus
+- WareRushAI's own / Saját fejlesztés: 5 (live: 3) — ChatGPT, Claude, E-mail-küldő, Make, Zapier
+- Till (POS) / Pénztár (POS): 11 (live: 1) — Clover, Epos Now, Erply, Lightspeed Retail R-Series, Lightspeed Retail X-Series, Loyverse POS, Shopify POS, Square POS, SumUp, WareRushAI Kassza, Zettle by PayPal
+- Supplier / Beszállító: 6 (live: 0) — BigBuy, CJdropshipping, Gelato, Printful, Printify, vidaXL
+- Customer service / Ügyfélszolgálat: 13 (live: 0) — Crisp, Freshdesk, Gladly, Gorgias, Groove, Help Scout, Intercom, Kustomer, LiveAgent, Tidio, Zammad, Zendesk, Zoho Desk
+- Webshop / Webshop: 36 (live: 1) — Adobe Commerce, BigCommerce, CCV Shop, Commercetools, CS-Cart, Ecwid, EKM, Gambio, Gomag, IdoSell, ikas, JTL-Shop, Jumpseller, Lightspeed, Medusa, MerchantPro, Odoo, OpenCart, Plentymarkets, PrestaShop, Saleor, Shoper, Shopify, Shopline, Shoprenter, Shoptet, Shopware, Spree Commerce, Square, Squarespace, Tiendanube, Unas, Upgates, VTEX, Wix, WooCommerce
 
-An invited partner gets their own workspace and permanently free B2B buying access; what they buy goes into their own stock.
+## Other languages
+- de: https://warerushai.com/de/
+- fr: https://warerushai.com/fr/
+- es: https://warerushai.com/es/
+- it: https://warerushai.com/it/
+- pt: https://warerushai.com/pt/
+- nl: https://warerushai.com/nl/
+- pl: https://warerushai.com/pl/
+- ro: https://warerushai.com/ro/
+- cs: https://warerushai.com/cs/
+- sk: https://warerushai.com/sk/
+- bg: https://warerushai.com/bg/
+- hr: https://warerushai.com/hr/
+- sl: https://warerushai.com/sl/
+- sv: https://warerushai.com/sv/
+- tr: https://warerushai.com/tr/
+- zh: https://warerushai.com/zh/
 
-## Plans
+## Product and legal pages
+- https://warerushai.com/
+- https://warerushai.com/hu/
+- https://warerushai.com/features
+- https://warerushai.com/hu/features
+- https://warerushai.com/integrations
+- https://warerushai.com/hu/integrations
+- https://warerushai.com/how-it-works
+- https://warerushai.com/hu/how-it-works
+- https://warerushai.com/pricing
+- https://warerushai.com/hu/pricing
+- https://warerushai.com/privacy
+- https://warerushai.com/hu/privacy
+- https://warerushai.com/terms
+- https://warerushai.com/hu/terms
+- https://warerushai.com/dpa
+- https://warerushai.com/hu/dpa
+- https://warerushai.com/imprint
+- https://warerushai.com/hu/imprint
 
-Starter, Business and Pro: EUR or USD 49, 99 and 199 per month, 14-day card-free trial.
+## English resources
+- [Knowledge base](https://warerushai.com/knowledge/): Practical explanations for merchants who list, stock and sell many changing products, including overstock, returns and shared B2B stock.
+- [WooCommerce inventory for overstock and mixed stock](https://warerushai.com/knowledge/woocommerce-inventory): How to keep a WooCommerce store in sync with a warehouse when every delivery brings new products: listing, stock and orders.
+- [Photo intake with AI assistance](https://warerushai.com/knowledge/photo-intake): Turn product photos into a reviewable product record while protecting the warehouse facts you entered.
+- [Background removal for product photos](https://warerushai.com/knowledge/background-removal): Prepare consistent product images without disguising the condition of returned or damaged goods.
+- [Shopify synchronisation and stock checks](https://warerushai.com/knowledge/shopify-sync): Connect product data, catalogue groups and inventory with Shopify while keeping incomplete products out of the live catalogue.
+- [B2B catalogues and the partner portal](https://warerushai.com/knowledge/b2b-catalog): Share ready products with selected partners and keep prices and visibility under the selling company’s control.
+- [From a shared catalogue cart to an order](https://warerushai.com/knowledge/cart-orders): Understand seller-specific order requests, confirmation and warehouse preparation.
+- [Partner prices, tax display and ECB currency rates](https://warerushai.com/knowledge/pricing-currency): Keep product classification, price levels, net or gross display and partner currencies consistent.
+- [Shelf locations and picking by location](https://warerushai.com/knowledge/shelf-bins): Use location codes to find products and organise warehouse preparation without splitting site inventory into a second stock system.
+- [Handling returns and mixed-condition stock](https://warerushai.com/knowledge/returns): Separate identity from condition, record defects and keep returned goods traceable during intake and resale.
+- [The trial, subscriptions and the free Catalogue](https://warerushai.com/knowledge/trial-plans): Understand the 14-day card-free trial, monthly plans and catalogue access after the trial.
+- [Data security and workspace separation](https://warerushai.com/knowledge/data-security): Learn what EU hosting, workspace access and AI-assisted processing mean for your business data.
+- [Stocky alternative for overstock, returns and B2B stock](https://warerushai.com/knowledge/stocky-alternative): Shopify retired its Stocky app in 2026. What merchants with mixed, fast-changing stock should look for in a replacement.
+- [How to list overstock and liquidation stock faster](https://warerushai.com/knowledge/overstock-listing): A practical workflow for turning mixed pallets, returns and seasonal lots into accurate webshop listings without typing every product by hand.
+- [EAN, ASIN, FNSKU, LPN and retailer article numbers explained](https://warerushai.com/knowledge/barcode-identification): Which codes on mixed stock identify the product, which identify a single unit, and how to use them for faster intake.
+- [AI product descriptions and Shopify categories: what to automate](https://warerushai.com/knowledge/ai-product-descriptions): Where AI saves time in product listings, where it makes mistakes, and how to keep listings accurate and search-friendly.
+- [Case study: listing Action overstock from the warehouse floor](https://warerushai.com/knowledge/case-overstock-store): How a Hungarian overstock retailer moved product listing from the office to the warehouse with photo and barcode intake.
+- [Seasonal stock: list Christmas and Easter lots before the season ends](https://warerushai.com/knowledge/seasonal-stock): Seasonal goods lose value fast. How to receive, list and sell holiday lots while demand is still there.
+- [Shopify collections and filters for mixed stock](https://warerushai.com/knowledge/shopify-collections): How to organise hundreds of unrelated products into collections and subcollection filters that customers can actually use.
+- [Spreadsheet or inventory app? When a small shop should switch](https://warerushai.com/knowledge/spreadsheet-vs-inventory-app): Signs that a spreadsheet no longer fits your stock, and what an inventory app should add beyond counting.
+- [Beyond Legacy ERP & SaaS: Why Outcomes as a Service (OaaS) Is the Future of Multi-Marketplace Commerce](https://warerushai.com/knowledge/outcomes-as-a-service-ecommerce): Why merchants are leaving rigid legacy ERPs for Outcomes as a Service (OaaS): 40-second AI product intake, 500+ integrations, and a 14-day card-free trial.
+- [One Inventory Across 137 Marketplaces: Zero Overselling, One-Click Shipping Labels, and One Hub Instead of Five Tools](https://warerushai.com/knowledge/zero-overselling-137-marketplaces): Sell on 137 marketplaces, 36 webshops, and POS from one inventory with zero overselling, one-click shipping labels, and one hub instead of five tools.
+- [Move on from Stocky with inventory in one place](https://warerushai.com/knowledge/shopify-stocky-alternative-2026): Real-time multichannel stock sync, supplier purchase orders, fast barcode and photo product intake, multiple warehouses, active Google categories and a 14-day trial.
+- [A transparent BaseLinker alternative without order-volume price surprises](https://warerushai.com/knowledge/baselinker-alternative-transparent-pricing): Predictable monthly pricing without order-volume hikes, 500 integrations, active Google categories, POS and B2B included, plus a 14-day free trial.
+- [A transparent alternative to Linnworks and Cin7](https://warerushai.com/knowledge/linnworks-cin7-alternative-transparent-pricing): Switch to published plans, a fast start, camera and barcode product intake, multi-warehouse sync, Google categories, POS and B2B.
+- [A Europe-ready alternative to Veeqo and Sellbrite](https://warerushai.com/knowledge/veeqo-sellbrite-alternative-europe-marketplaces): Connect 500 integrations, including 137 marketplaces, 36 webshops, 79+ couriers and 56 invoicers, with real-time stock sync and full support in 18 languages.
+- [Move beyond Excel and slow manual ERP stock management](https://warerushai.com/knowledge/excel-manual-erp-alternative-ecommerce): Capture products instantly with mobile barcode scanning and photos, sync stock in real time across 137 marketplaces and 36 webshops, and prevent overselling.
+- [User guide](https://warerushai.com/guide): Follow the workflow from your first workspace to intake, inventory and partner orders. Available actions depend on your role and subscription.
+- [Register and create your company](https://warerushai.com/guide/getting-started): Set up your account, company workspace and initial access.
+- [Your first product from a photo](https://warerushai.com/guide/first-product): Save the warehouse basics, then check the background product result.
+- [Inventory and shelf locations](https://warerushai.com/guide/inventory-shelves): Keep site quantities and physical locations understandable.
+- [Prepare an order in shelf order](https://warerushai.com/guide/picking): Use shelf codes as an aid while verifying real items and quantities.
+- [Sales and returns](https://warerushai.com/guide/sales-returns): Record the real movement and review returned goods before resale.
+- [Connect Shopify](https://warerushai.com/guide/shopify): Authorise the store and check products, collections and stock.
+- [Connect WooCommerce](https://warerushai.com/guide/woocommerce): Connect a WordPress store in one click, bring in existing products and switch on sync.
+- [Catalogue, partners, cart and orders](https://warerushai.com/guide/catalogue-orders): Share an offer and follow a partner order through confirmation.
+- [Settings and company defaults](https://warerushai.com/guide/settings): Review saved defaults and access in the shared Settings screen.
+- [Trial and subscription](https://warerushai.com/guide/subscription): Review access before and after the 14-day trial.
+- [Connect WareRushAI to Claude and ChatGPT (MCP)](https://warerushai.com/guide/developers-mcp-connector): Add the WareRushAI MCP connector to your own AI assistant and ask about your stock, products, listings and orders.
+- [WareRushAI MCP tools reference](https://warerushai.com/guide/developers-mcp-tools): The read and write tools of the WareRushAI MCP server, their scopes and what they return or change.
+- [WareRushAI public REST API (read-only)](https://warerushai.com/guide/developers-rest-api): Read your products, stock, orders, missing data and marketplace errors from Zapier, Make, n8n or your own code with an API key. OpenAPI 3.1 description included.
+- [Security and privacy of the WareRushAI connector](https://warerushai.com/guide/developers-security-privacy): How access is granted, limited, audited and revoked when an AI assistant reads your WareRushAI data.
+- [Account and requesting account deletion](https://warerushai.com/guide/app-account): Settings → Account shows the email address you are signed in with, and lets you request deletion of your account. Every role can open it.
+- [AI allowance allocation](https://warerushai.com/guide/app-ai-allowance): AI Allowance shows usage and limits for interactive and background AI work, the monthly cost breakdown, and any optional per-tenant custom monthly AI cap (ai_cost_cap_usd_cents). It belongs to the Subscription area…
+- [Connect your AI assistant (ChatGPT, Claude, Gemini)](https://warerushai.com/guide/app-ai-connect): Ask your own AI assistant (ChatGPT, Claude, Gemini for business) about your WareRushAI account: for example "how much stock is in Bonyhád?", "which products did not go live on Allegro, and why?", "which orders are…
+- [AI settings – what AI does for you](https://warerushai.com/guide/app-ai-settings): On Settings → AI settings you decide which tasks Neural Engine (WareRushAI's built-in AI engine) performs. Anything you turn off disappears from the app, doesn't run in the background and uses no AI allowance. You do…
+- [API keys (public REST API)](https://warerushai.com/guide/app-api-keys): On the Integrations API keys tab you create a key that lets Zapier, Make, n8n or your own script read the products, stock and orders of your company, read-only. The tab is usable once the public API is switched on…
+- [Appearance settings](https://warerushai.com/guide/app-appearance): • System follows the device's light or dark setting. • Light always uses the light theme. • Dark always uses the dark theme. Select one of the three options. The screen switches to the chosen theme immediately. This…
+- [Condition pricing](https://warerushai.com/guide/app-auto-pricing): Condition Pricing sets percentages by stock class and product condition. Owners and admins can manage it.
+- [Business settings](https://warerushai.com/guide/app-business): Business settings control the company's sales channels and operational switches (such as Dropshipping and packaging management). Only owners and admins can change them.
+- [Connect a carrier](https://warerushai.com/guide/app-carriers): On the Carriers tab of Integrations you connect your own carrier contracts. Every supported domestic, EU and global carrier uses a real HTTP/REST adapter (zero stubs): GLS, Foxpost, Packeta, MPL, DPD, Sameday,…
+- [Catalog settings](https://warerushai.com/guide/app-catalog-settings): Catalog Settings controls sharing and display of your product catalog. Owners and admins can access it.
+- [Catalog](https://warerushai.com/guide/app-catalog): Catalog lets you browse your own offer and — when the Dropshipping switch is enabled — supplier offers available in WareRushAI (WRA Catalog / Dropshipping 2.0). Owners, admins and sales users can open it.
+- [Manage product categories (Google Product Taxonomy)](https://warerushai.com/guide/app-categories): Under Data Hub → Categories, you manage the built-in 18-language official Google Product Taxonomy category tree, inspect product category coverage and fix uncategorized products in one place. Consistent category…
+- [Company profile](https://warerushai.com/guide/app-company-profile): Company Profile lets owners and admins edit company details and operating settings.
+- [Warehouse dashboard](https://warerushai.com/guide/app-dashboard): The Dashboard brings orders, revenue, stock health and fulfillment progress together in one place. Check the reporting period and the explanation for each figure so you know which information the summary covers.
+- [Data center](https://warerushai.com/guide/app-data): Data Center groups Categories / Collections, Import and export, Gray zone and Missing data views (Categories / Collections live in Data Center, not in Office). The side menu opens the chosen view directly. Category…
+- [Discounts and price levels](https://warerushai.com/guide/app-discounts): • Price levels (customer tiers): create, edit, activate or deactivate price levels (e.g. Reseller, VIP, Wholesale) and assign them to partners. • Discount rules: separate rule groups cover timed promotions, tiered…
+- [External warehouse (3PL)](https://warerushai.com/guide/app-external-warehouse): Choose External warehouse (3PL) from Logistics. Search by provider name or filter by country. This page is available on desktop.
+- [Connect an external warehouse (Fulfillment / 3PL)](https://warerushai.com/guide/app-fulfillment): The dedicated External warehouse (3PL) / Fulfillment tab is under Settings → Integrations and channels. It pairs with the external warehouse view in Logistics: configure the partner here, then follow handed-off…
+- [Home](https://warerushai.com/guide/app-home): When you open the app, a clean pulsing indicator shows that the screen is loading. Wait for the tiles and summaries to appear. If loading stops, refresh the page or open the question mark in the header to ask for help.
+- [Webshop integrations](https://warerushai.com/guide/app-integrations): Open Settings → Integrations and channels to connect webshops, marketplaces and services that support your operations. The catalog contains more than 500 integrations: 36 webshops, 137 marketplaces, 56 invoicing…
+- [Connect invoicing](https://warerushai.com/guide/app-invoicing): The Invoicing tab in Integrations connects your supported invoicing providers — including Számlázz.hu, Billingo, Paraşüt and additional international invoicing services. Every invoicing integration runs on a real…
+- [Configure label printing](https://warerushai.com/guide/app-labels): Use Settings → App settings → Labels to turn product and bin label printing on or off. Printing stays on by default for existing companies.
+- [Default language](https://warerushai.com/guide/app-languages): Languages lets owners and admins set the workspace default language and inspect language packs.
+- [Location settings](https://warerushai.com/guide/app-locations): • For a new location, enter at least a name and optionally its type and other details, then select Add. • Select Edit on an existing location. Save records changes; Cancel leaves edit mode. • You can set a default…
+- [Courier pickup](https://warerushai.com/guide/app-logistics-pickups): See which couriers and contracts have parcels labelled today and whether you still need to order a pickup or close a manifest. Expand a card to view order and tracking numbers.
+- [Logistics – 3-pillar Logistics Hub](https://warerushai.com/guide/app-logistics): The Logistics dashboard brings shipments from different carriers together in one view. Use the overview to find parcels waiting for dispatch, check delivery progress, and see which orders need attention across your…
+- [Marketing – Autopilot, Email CRM, Ads and SEO](https://warerushai.com/guide/app-marketing): The Marketing menu (/app/marketing) brings together your company's growth channels: WRA Marketing Autopilot, GDPR Email CRM, ad conversion sync, influencers and search engine optimisation (SEO). Marketplaces and…
+- [Marketplace channels](https://warerushai.com/guide/app-marketplace-channels): In Settings, open Enabled integrations and search for the marketplace channel you want to use. The catalog includes more than 137 marketplaces, including Galaxus, Skroutz, Heureka, CHECK24, Spartoo and many operators…
+- [Manage marketplaces](https://warerushai.com/guide/app-marketplaces): The Marketplaces workspace brings together selling across more than 137 marketplaces. The catalog includes Galaxus, Skroutz, Heureka, CHECK24, Spartoo and marketplaces operated through Mirakl. You can review your…
+- [More integrations (POS, inventory systems, suppliers, helpdesk, conversion)](https://warerushai.com/guide/app-more-integrations): The More integrations catalog contains more than 500 connections: 36 webshops, 137 marketplaces, 56 invoicing systems, more than 79 carriers, 10 third-party fulfillment providers, plus price comparison and marketing…
+- [Office](https://warerushai.com/guide/app-office): Use the Office workspace tabs to move between Overview, Quotes, Messages, Delivery notes, Invoices, Returns, Purchases, and Reports. Each tab brings together the tasks for that part of your work, so you can follow…
+- [Orders and picking](https://warerushai.com/guide/app-orders): The Orders page separates customer orders from orders your company placed with another business. On mobile, the header has two rows: the first switches between Incoming and Own orders; the second provides Status,…
+- [Partner details](https://warerushai.com/guide/app-partner-detail): Partner Details lets you edit company and contract information and catalog access settings.
+- [Import partners from CSV](https://warerushai.com/guide/app-partner-import): CSV Import helps create multiple partners with a preview. Import starts only after confirmation.
+- [Partners](https://warerushai.com/guide/app-partners): Partners lets you search, add and open business partners. Pending partner requests also appear here.
+- [Reset a forgotten password](https://warerushai.com/guide/app-password-reset): Use this to set a new password if you sign in with an email address and password but have forgotten the password. Google sign-in has no separate WareRushAI password; manage that password in your Google Account.
+- [Till – in-store sales with a cash register](https://warerushai.com/guide/app-pos): Use the Point of Sale screen to record an in-store sale on a computer, tablet, or mobile device. Scan a product barcode with a handheld reader, use the camera scanner, or search by product name or item number, then…
+- [Document templates](https://warerushai.com/guide/app-print-templates): Document Templates controls how printable documents look. Owners and admins can edit them.
+- [Product details](https://warerushai.com/guide/app-product-detail): Product Details shows the selected product's data, photos, price and stock by location. Available actions depend on your role and enabled modules.
+- [Add a product](https://warerushai.com/guide/app-product-intake): When adding a product, enter its details and record the incoming quantity and storage location. Scan a barcode and take a photo to let the recognition assistant identify the item and pre-fill product details. Review…
+- [Find products](https://warerushai.com/guide/app-products): On desktop or mobile, use Products to search the full catalog. On mobile, the search and filter bar helps narrow the list quickly. Stock status badges show whether an item is available, running low or out of stock.
+- [Scan a barcode](https://warerushai.com/guide/app-scan): Scan finds products by barcode or product code. You can type a code or open the camera.
+- [Settings](https://warerushai.com/guide/app-settings): Settings is the menu for company and app preferences. It shows only topics available to your role.
+- [Confirm a Shopify installation](https://warerushai.com/guide/app-shopify-install): This page links a store installed from the Shopify App Store to the signed-in user's company. It shows the pending store name and whether connection is available.
+- [Start page after sign-in](https://warerushai.com/guide/app-start): /app/start redirects you after sign-in to the starting page for your role and device. It has no separate editing screen.
+- [Stock movements](https://warerushai.com/guide/app-stock-movements): The Stock Movements log lists every recorded inventory change in time order. Use it as an audit trail when a product quantity differs from what you expect: you can trace when the stock changed, what caused the…
+- [Subscription overview](https://warerushai.com/guide/app-subscription): Subscription shows the company's current plan, status and resource usage. Owners and admins can access it.
+- [Users and invitations](https://warerushai.com/guide/app-users): • Review the member list to check existing access. • Select Invite to open the invitation dialog for a new teammate. • Pending invitations appear separately so you can see which ones still await acceptance. Changing…
+- [Warehouse operations](https://warerushai.com/guide/app-warehouse): From Warehouse you can start receiving, issuing, transfers, adjustments and inventory counts. Pallet opens pallet work, while Bins and Labels help you manage storage locations and product or shelf markings.
+- [Troubleshooting – eMAG](https://warerushai.com/guide/troubleshooting-emag): Known issues and their fixes: eMAG. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Allegro](https://warerushai.com/guide/troubleshooting-allegro): Known issues and their fixes: Allegro. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Marketplace feeds](https://warerushai.com/guide/troubleshooting-feeds): Known issues and their fixes: Marketplace feeds. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Amazon](https://warerushai.com/guide/troubleshooting-amazon): Known issues and their fixes: Amazon. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Point of sale (POS)](https://warerushai.com/guide/troubleshooting-pos): Known issues and their fixes: Point of sale (POS). What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Office and invoicing](https://warerushai.com/guide/troubleshooting-office): Known issues and their fixes: Office and invoicing. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Documents](https://warerushai.com/guide/troubleshooting-documents): Known issues and their fixes: Documents. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Orders](https://warerushai.com/guide/troubleshooting-orders): Known issues and their fixes: Orders. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Pepita](https://warerushai.com/guide/troubleshooting-pepita): Known issues and their fixes: Pepita. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Catalogue](https://warerushai.com/guide/troubleshooting-catalog): Known issues and their fixes: Catalogue. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Partners](https://warerushai.com/guide/troubleshooting-partners): Known issues and their fixes: Partners. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – General app behaviour](https://warerushai.com/guide/troubleshooting-app): Known issues and their fixes: General app behaviour. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Label printing](https://warerushai.com/guide/troubleshooting-labels): Known issues and their fixes: Label printing. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Warehouse](https://warerushai.com/guide/troubleshooting-warehouse): Known issues and their fixes: Warehouse. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Árukereső](https://warerushai.com/guide/troubleshooting-arukereso): Known issues and their fixes: Árukereső. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Shopify](https://warerushai.com/guide/troubleshooting-shopify): Known issues and their fixes: Shopify. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Artificial intelligence](https://warerushai.com/guide/troubleshooting-ai): Known issues and their fixes: Artificial intelligence. What causes them, what the system does by itself, and what you need to do.
+- [Troubleshooting – Logistics and carriers](https://warerushai.com/guide/troubleshooting-logistics): Known issues and their fixes: Logistics and carriers. What causes them, what the system does by itself, and what you need to do.
+- [Whitepaper](https://warerushai.com/whitepaper): How WareRushAI connects product intake, inventory and B2B selling. Product overview and operating limits, revised 27 October 2026.
+- [Frequently asked questions](https://warerushai.com/faq): Answers about intake, AI assistance, subscriptions and integrations.
+- [Partner and press kit – WareRushAI](https://warerushai.com/partner-kit): Logos, short and long descriptions, colours, usage rules and suggested wording so you can feature WareRushAI on your own site.
+- [Free barcode checker: EAN, UPC, ASIN, FNSKU and LPN](https://warerushai.com/tools/barcode-checker): Check a barcode’s type and check digit, and see which GS1 organisation issued an EAN prefix. Free, in your browser, no sign-up.
+- [Free Shopify product category finder](https://warerushai.com/tools/shopify-category-finder): Search Shopify’s Standard Product Taxonomy by keyword and copy the exact category path and ID for your products. Free, no sign-up.
+- [Free liquidation pallet and overstock profit calculator](https://warerushai.com/tools/pallet-profit-calculator): Estimate revenue, fees, listing time and profit for an overstock or liquidation lot before you buy it. Free, runs in your browser.
+- [Integrations](https://warerushai.com/integraciok): WareRushAI connects the webshop, the marketplaces, the shop till and the invoicing software in one system. Here are the invoicing integrations in detail.
+- [Számlázz.hu integration – automatic invoicing in WareRushAI](https://warerushai.com/integraciok/szamlazz): Connect Számlázz.hu to WareRushAI: invoices from the shop till and from sales, test mode, cancellation, buyer details from the tax number. AI-powered inventory, webshop and marketplace management.
+- [Billingo integration – automatic invoicing in WareRushAI](https://warerushai.com/integraciok/billingo): Connect Billingo to WareRushAI: invoices from the shop till and from sales, draft mode, cancellation, PDF. AI-powered inventory, webshop and marketplace management.
 
-## Human oversight
+## Magyar források
+- [Tudástár](https://warerushai.com/hu/knowledge/): Gyakorlati tudnivalók azoknak a kereskedőknek, akik sok, folyton változó terméket vesznek fel, tárolnak és értékesítenek, a túlkészletet, a visszárut és a megosztott B2B-készletet is beleértve.
+- [WooCommerce-készletkezelés overstock és vegyes áru esetén](https://warerushai.com/hu/knowledge/woocommerce-inventory): Hogyan maradjon szinkronban a WooCommerce-webáruház és a raktár, ha minden szállítmány új termékeket hoz: felvitel, készlet és rendelések.
+- [Fotós termékfelvétel AI-segítséggel](https://warerushai.com/hu/knowledge/photo-intake): A termékfotóból ellenőrizhető adatlap készül, miközben a kézzel megadott raktári tényadatok megmaradnak.
+- [Háttéreltávolítás a termékfotókon](https://warerushai.com/hu/knowledge/background-removal): Egységes termékképek úgy, hogy a visszárus vagy sérült áru tényleges állapota továbbra is megismerhető maradjon.
+- [Shopify-szinkron és készletellenőrzés](https://warerushai.com/hu/knowledge/shopify-sync): Termékadatok, katalóguscsoportok és készlet összekapcsolása a Shopify-jal, a félkész termékek élő megjelenítése nélkül.
+- [B2B-katalógus és partnerportál](https://warerushai.com/hu/knowledge/b2b-catalog): Kész termékek megosztása a kiválasztott partnerekkel, az eladó által szabályozott árakkal és láthatósággal.
+- [A megosztott katalógus kosarától a rendelésig](https://warerushai.com/hu/knowledge/cart-orders): Eladónkénti rendelési kérelmek, visszaigazolás és raktári összekészítés érthetően.
+- [Partnerárak, nettó/bruttó megjelenítés és EKB-árfolyam](https://warerushai.com/hu/knowledge/pricing-currency): Árukategória, árszint, adótartalom és partnerdeviza összehangolása.
+- [Polchelyek és polcsorrendes összekészítés](https://warerushai.com/hu/knowledge/shelf-bins): Helykódok a termékek megtalálásához és az összekészítéshez, külön polcszintű készletrendszer nélkül.
+- [Visszáru és vegyes állapotú készlet kezelése](https://warerushai.com/hu/knowledge/returns): A termék azonossága és állapota külön adat: hibák rögzítése és visszáru követése a felvételtől az újraértékesítésig.
+- [Próbaidő, előfizetés és ingyenes Katalógus](https://warerushai.com/hu/knowledge/trial-plans): A 14 napos, kártya nélküli próba, a havi csomagok és a megmaradó katalógus-hozzáférés feltételei.
+- [Adatbiztonság és munkaterületek elkülönítése](https://warerushai.com/hu/knowledge/data-security): Mit jelent az EU-s tárhely, a munkaterületi hozzáférés és az AI-feldolgozás a vállalkozás adatainál?
+- [Stocky-alternatíva overstock, visszáru és B2B készlet kezeléséhez](https://warerushai.com/hu/knowledge/stocky-alternative): A Shopify 2026-ban megszüntette a Stocky alkalmazást. Mit érdemes keresni helyette, ha vegyes, gyorsan változó a készleted?
+- [Hogyan vigyük fel gyorsabban az overstock és felszámolási árut](https://warerushai.com/hu/knowledge/overstock-listing): Gyakorlati munkamenet ahhoz, hogy a vegyes raklapokból, visszárukból és szezonális tételekből pontos webshopos termék legyen, kézi gépelés nélkül.
+- [EAN, ASIN, FNSKU, LPN és kereskedői cikkszámok röviden](https://warerushai.com/hu/knowledge/barcode-identification): Melyik kód azonosítja a terméket, melyik egyetlen darabot a vegyes készleten, és hogyan gyorsítják a felvitelt.
+- [AI-termékleírás és Shopify-kategória: mit érdemes automatizálni](https://warerushai.com/hu/knowledge/ai-product-descriptions): Hol spórol időt az AI a termékadatlapoknál, hol hibázik, és hogyan maradnak pontosak és kereshetők az adatlapok.
+- [Esettanulmány: Action-overstock felvitele közvetlenül a raktárból](https://warerushai.com/hu/knowledge/case-overstock-store): Hogyan került egy magyar overstock-kereskedő termékfelvitele az irodából a raktárba fotós és vonalkódos felvétellel.
+- [Szezonális áru: karácsonyi és húsvéti tételek felvitele a szezon vége előtt](https://warerushai.com/hu/knowledge/seasonal-stock): A szezonális áru gyorsan veszít az értékéből. Hogyan vedd át, vidd fel és add el az ünnepi tételeket, amíg van rá kereslet.
+- [Shopify-kollekciók és szűrők vegyes készlethez](https://warerushai.com/hu/knowledge/shopify-collections): Hogyan rendezz több száz egymástól független terméket olyan kollekciókba és alkollekció-szűrőkbe, amelyeket a vásárlók tényleg használnak.
+- [Táblázat vagy készletkezelő? Mikor váltson egy kis bolt](https://warerushai.com/hu/knowledge/spreadsheet-vs-inventory-app): Jelek, hogy a táblázat már nem bírja a készletet, és mit kell egy készletkezelőnek tudnia a számoláson túl.
+- [A régi webshop-szoftverek kora lejárt: miért az Eredmény mint szolgáltatás (OaaS) a kereskedelem jövője?](https://warerushai.com/hu/knowledge/outcomes-as-a-service-ecommerce): Miért cserélik le a kereskedők a bonyolult ERP-ket Eredmény mint szolgáltatásra (OaaS): 40 mp-es AI termékfelvitel, 500+ integráció és 14 napos ingyenes próba.
+- [1 készletből 137 piactérre: nulla túladás, 1 kattintásos futárcímke és 5 szoftver helyett egy központ](https://warerushai.com/hu/knowledge/zero-overselling-137-marketplaces): Hogyan értékesíts 137 piactéren, 36 webshopban és kasszán egy készletből túladás nélkül, 1 kattintásos futárcímkével és 5 külön szoftver helyett egy központból.
+- [Shopify Stocky után: készletkezelés egy helyen](https://warerushai.com/hu/knowledge/shopify-stocky-alternative-2026): Valós idejű többcsatornás készletszinkron, beszállítói rendelések, gyors vonalkódos és fotós termékfelvétel, több raktár, aktív Google-kategóriák és 14 napos próba.
+- [Átlátható BaseLinker-alternatíva rendelési díjmeglepetések nélkül](https://warerushai.com/hu/knowledge/baselinker-alternative-transparent-pricing): Kiszámítható havi díj rendelésvolumen-emelés nélkül, 500 integráció, aktív Google-kategóriák, POS és B2B, valamint 14 napos próba.
+- [Átlátható alternatíva a Linnworks és Cin7 helyett](https://warerushai.com/hu/knowledge/linnworks-cin7-alternative-transparent-pricing): Válts kiszámítható díjakra, gyors indulásra, vonalkódos termékfelvételre, több raktár szinkronjára, Google-kategóriákra, POS-ra és B2B-re.
+- [Veeqo és Sellbrite helyett európai piacterekhez](https://warerushai.com/hu/knowledge/veeqo-sellbrite-alternative-europe-marketplaces): 500 integráció 137 piactérrel, 36 webshoppal, több mint 79 futárral és 56 számlázóval; valós idejű készletszinkron és teljes, 18 nyelvű felület.
+- [Váltson Excelről és lassú kézi ERP-ről gyors, átlátható készletkezelésre](https://warerushai.com/hu/knowledge/excel-manual-erp-alternative-ecommerce): Vegye fel termékeit azonnal mobilos vonalkódolvasással és fényképpel, szinkronizálja készletét valós időben 137 piactér és 36 webáruház között, és előzze meg a túladást.
+- [Használati útmutató](https://warerushai.com/hu/guide): Az első munkaterülettől a bevételezésen át a partneri rendelésig. Az elérhető műveleteket a jogosultság és az előfizetés határozza meg.
+- [Regisztráció és cég létrehozása](https://warerushai.com/hu/guide/getting-started): Fiók, vállalati munkaterület és kezdeti hozzáférés beállítása.
+- [Első termék felvétele fotóról](https://warerushai.com/hu/guide/first-product): Raktári alapadatok mentése, majd a háttérben elkészült termékadatok ellenőrzése.
+- [Készlet és polchelyek](https://warerushai.com/hu/guide/inventory-shelves): Telephelyi mennyiségek és fizikai helyek áttekinthető kezelése.
+- [Összekészítés polcsorrendben](https://warerushai.com/hu/guide/picking): A polckód segít az útvonalban, a tényleges terméket és mennyiséget továbbra is ellenőrizni kell.
+- [Értékesítés és visszáru](https://warerushai.com/hu/guide/sales-returns): A tényleges árumozgás rögzítése és a visszahozott áru vizsgálata újraértékesítés előtt.
+- [Shopify csatlakoztatása](https://warerushai.com/hu/guide/shopify): Áruház engedélyezése, majd termékek, kollekciók és készlet ellenőrzése.
+- [WooCommerce csatlakoztatása](https://warerushai.com/hu/guide/woocommerce): WordPress-webáruház bekötése egy kattintással, meglévő termékek áthozatala és a szinkron bekapcsolása.
+- [Katalógus, partnerek, kosár és rendelés](https://warerushai.com/hu/guide/catalogue-orders): Ajánlat megosztása és partneri rendelés követése a visszaigazolásig.
+- [Beállítások és vállalati alapértékek](https://warerushai.com/hu/guide/settings): Mentett alapértékek és hozzáférések áttekintése a közös Beállítások képernyőn.
+- [Próbaidő és előfizetés](https://warerushai.com/hu/guide/subscription): Hozzáférés ellenőrzése a 14 napos próba alatt és után.
+- [A WareRushAI csatlakoztatása Claude-hoz és ChatGPT-hez (MCP)](https://warerushai.com/hu/guide/developers-mcp-connector): Add hozzá a WareRushAI MCP-csatolót a saját AI-asszisztensedhez, és kérdezz a készletedről, termékeidről, piactéri hirdetéseidről és rendeléseidről.
+- [A WareRushAI MCP-eszközeinek referenciája](https://warerushai.com/hu/guide/developers-mcp-tools): A WareRushAI MCP-szerver olvasó és író eszközei, a hozzájuk tartozó jogosultság és az, amit visszaadnak vagy módosítanak.
+- [A WareRushAI nyilvános REST API-ja (csak olvasás)](https://warerushai.com/hu/guide/developers-rest-api): Termékeid, készleted, rendeléseid, hiányos adataid és piactéri hibáid olvasása Zapierből, Make-ből, n8n-ből vagy saját kódból API-kulccsal. OpenAPI 3.1 leírással.
+- [A WareRushAI-csatoló biztonsága és adatvédelme](https://warerushai.com/hu/guide/developers-security-privacy): Hogyan adható, korlátozható, naplózható és vonható vissza a hozzáférés, amikor egy AI-asszisztens olvassa a WareRushAI-adataidat.
+- [Fiók és a fiók törlésének kérése](https://warerushai.com/hu/guide/app-account): A Beállítások → Fiók oldalon látod, melyik e-mail-címmel vagy bejelentkezve, és itt kérheted a fiókod törlését. Az oldal minden szerepnek elérhető.
+- [AI-keret felosztása](https://warerushai.com/hu/guide/app-ai-allowance): Az AI-keret fülön az interaktív és a háttérben futó AI-használat keretét, a havi költségbontást és az opcionális egyedi havi AI-költségplafont (ai_cost_cap_usd_cents) láthatod. A fül az Előfizetés témához tartozik (a…
+- [AI-asszisztens csatlakoztatása (ChatGPT, Claude, Gemini)](https://warerushai.com/hu/guide/app-ai-connect): A saját AI-asszisztensedből (ChatGPT, Claude, céges Gemini) kérdezhetsz a WareRushAI-fiókodról: például „mennyi áru van Bonyhádon?”, „melyik termék nem került ki az Allegróra, és miért?”, „melyik rendelés vár…
+- [AI beállítások – mit végezzen el az AI](https://warerushai.com/hu/guide/app-ai-settings): A Beállítások → AI beállítások oldalon döntöd el, mely munkákat végezze el a Neural Engine (a WareRushAI beépített AI-motorja). Amit kikapcsolsz, az eltűnik a felületről, a háttérben sem fut, és nem fogy rá AI-keret.…
+- [API-kulcsok (nyilvános REST API)](https://warerushai.com/hu/guide/app-api-keys): Az Integrációk API-kulcsok fülén olyan kulcsot hozhatsz létre, amellyel a Zapier, a Make, az n8n vagy a saját szkripted csak olvasni tudja a cég termékeit, készletét és rendeléseit. A fül akkor használható, ha a…
+- [Megjelenés beállítása](https://warerushai.com/hu/guide/app-appearance): A Megjelenés fülön kiválaszthatod, hogyan jelenjen meg az alkalmazás ezen az eszközön.
+- [Állapot szerinti árazás](https://warerushai.com/hu/guide/app-auto-pricing): Az Automatikus árazás fülön a készletbesorolás és a termék állapota szerinti százalékokat állíthatod be. Tulajdonos vagy admin kezelheti.
+- [Üzleti modell beállítása](https://warerushai.com/hu/guide/app-business): Az Üzleti modell fülön a vállalat értékesítési csatornáit és működési kapcsolóit állíthatod be (például Dropshipping és göngyöleg/csomagolás kezelés). Csak a tulajdonos és az admin módosíthatja.
+- [Futár bekötése](https://warerushai.com/hu/guide/app-carriers): Az Integrációk Futárok fülén a saját futárszerződéseidet kötheted a céghez. Minden támogatott hazai, európai és globális futár valós HTTP/REST adapterrel működik (0 stub): GLS, Foxpost, Packeta, MPL, DPD, Sameday,…
+- [Katalógus beállításai](https://warerushai.com/hu/guide/app-catalog-settings): A Katalógus beállításai a saját termékkatalógus megosztását és megjelenítését szabályozzák. A fül tulajdonosnak és adminnak érhető el.
+- [Katalógus](https://warerushai.com/hu/guide/app-catalog): A Katalógus oldalon a saját kínálatot és — ha a Dropshipping kapcsoló engedélyezve van — a WareRushAI-rendszerben elérhető beszállítói kínálatot (WRA Katalógus / Dropshipping 2.0) böngészheted. Az oldal tulajdonosi,…
+- [Termékkategóriák kezelése (Google Product Taxonomy)](https://warerushai.com/hu/guide/app-categories): Az Adatközpont → Kategóriák nézetben kezeled a beépített, 18 nyelvű hivatalos Google Product Taxonomy kategóriafát, áttekinted a termékek besorolását, valamint egy helyen javíthatod a még besorolatlan termékeket. A…
+- [Cégadatok](https://warerushai.com/hu/guide/app-company-profile): A Cégadatok fülön a vállalat alapadatait és működési beállításait szerkesztheted. Tulajdonos vagy admin módosíthatja.
+- [Raktári áttekintő](https://warerushai.com/hu/guide/app-dashboard): A Dashboard egy helyen foglalja össze a rendeléseket, a bevételt, a készlet állapotát és a teljesítés előrehaladását. Nézd meg az időszakot és az egyes mutatók magyarázatát, hogy tudd, milyen adatok alapján készült…
+- [Adatközpont](https://warerushai.com/hu/guide/app-data): Az Adatközpont a Kategóriák / Kollekciók, az Import és export, a Szürke zóna és az Adathiányos termékek nézeteit fogja össze (a Kategóriák / Kollekciók az Adatközpontban találhatók, nem az Irodában). Az oldalsó menü…
+- [Kedvezmények és árszintek](https://warerushai.com/hu/guide/app-discounts): A Kedvezmények fülön árszinteket és kedvezményszabályokat kezelhetsz. Tulajdonos és admin módosíthatja.
+- [Külső raktár (3PL)](https://warerushai.com/hu/guide/app-external-warehouse): A Logisztika menüben válaszd a Külső raktár (3PL) oldalt. Keress szolgáltatóra név szerint, vagy szűrj országra. Az oldal számítógépen használható.
+- [Külső raktár (Fulfillment / 3PL) bekötése](https://warerushai.com/hu/guide/app-fulfillment): A dedikált Külső raktár (3PL) / Fulfillment lapot a Beállítások – Integrációk és csatornák alatt találod. Ez a Logisztika külső raktári nézetéhez kapcsolódik: itt állítod be a partnert, a Logisztikában pedig…
+- [Kezdőoldal](https://warerushai.com/hu/guide/app-home): Amikor megnyitod az alkalmazást, egy rövid, tiszta pulzáló jelzés mutatja, hogy a képernyő töltődik. Várd meg, amíg a csempék és az összefoglalók megjelennek; ha a betöltés megszakad, frissítsd az oldalt, vagy kérj…
+- [Webshop-integrációk](https://warerushai.com/hu/guide/app-integrations): A Beállítások – Integrációk és csatornák területen kapcsolhatod össze a webshopokat, piactereket és a működést segítő szolgáltatásokat. A több mint 500 integrációból álló kínálat része 36 webshop, 137 piactér, 56…
+- [Számlázó összekötése](https://warerushai.com/hu/guide/app-invoicing): Az Integrációk Számlázók fülén a támogatott számlázó szolgáltatóidat kötheted a céghez — többek között Számlázz.hu, Billingo, Paraşüt és további nemzetközi számlázó rendszereket. Minden számlázó integráció valós…
+- [Címkenyomtatás beállítása](https://warerushai.com/hu/guide/app-labels): A Beállítások → App beállítások → Címkék fülön ki- vagy bekapcsolhatod a termék- és polchelycímkék nyomtatását. Régi cégeknél a címkenyomtatás alapból bekapcsolva marad.
+- [Alapértelmezett nyelv](https://warerushai.com/hu/guide/app-languages): A Nyelvek fülön a munkaterület alapértelmezett nyelvét állíthatod be, és megtekintheted a nyelvi csomagokat. Tulajdonos és admin éri el.
+- [Telephelyek beállítása](https://warerushai.com/hu/guide/app-locations): A Telephelyek fülön a raktári és bolti telephelyeket kezeled. Új telephely felvételére és meglévő módosítására tulajdonosi vagy adminisztrátori jogosultság kell.
+- [Futárrendelés](https://warerushai.com/hu/guide/app-logistics-pickups): Itt látod, hogy ma mely futárokhoz és szerződésekhez vannak csomagcímkék, és külön kell-e futárt rendelned vagy feladójegyzéket zárnod. A kártyán lenyithatod a rendelésszámokat és követési számokat.
+- [Logisztika – 3 pilléres Logisztikai Központ](https://warerushai.com/hu/guide/app-logistics): A Logisztika egységes irányítópultján egy nézetben követheted a különböző futárszolgálatok küldeményeit. Az áttekintő segít megtalálni a feladásra váró csomagokat, ellenőrizni a szállítási állapotokat és látni, mely…
+- [Marketing – Robotpilóta, Email CRM, hirdetések és SEO](https://warerushai.com/hu/guide/app-marketing): A Marketing menüben (/app/marketing) kezeled a céged növekedési csatornáit: a WRA Marketing Robotpilótát, a GDPR Email CRM-et, a hirdetési konverzió-szinkront, az influenszereket és a keresőoptimalizálást (SEO). A…
+- [Piactéri csatornák](https://warerushai.com/hu/guide/app-marketplace-channels): A Beállítások piactéri részén, az Engedélyezett integrációk listában keresd meg a használni kívánt csatornát, majd engedélyezd. A több mint 137 lehetőség között szerepel a Galaxus, a Skroutz, a Heureka, a CHECK24, a…
+- [Piactér kezelése](https://warerushai.com/hu/guide/app-marketplaces): A Piacterek munkaterületen egy helyről kezelheted az értékesítést több mint 137 piactéren. A kínálatban többek között a Galaxus, a Skroutz, a Heureka, a CHECK24, a Spartoo és a Mirakl rendszert használó piacterek is…
+- [További integrációk (kassza, készletrendszer, beszállító, ügyfélszolgálat, konverzió)](https://warerushai.com/hu/guide/app-more-integrations): A További integrációk katalógusban több mint 500 kapcsolat közül választhatsz: 36 webshop, 137 piactér, 56 számlázórendszer, több mint 79 szállító, 10 külső teljesítési szolgáltató, valamint ár-összehasonlító és…
+- [Iroda](https://warerushai.com/hu/guide/app-office): Az Iroda munkaterületen az Áttekintő, Ajánlatok, Üzenetek, Szállítólevelek, Számlák, Visszáru, Beszerzések és Kimutatások fülek között válthatsz. Mindegyik fül a hozzá tartozó napi feladatokat fogja össze, így egy…
+- [Rendelések és összekészítés](https://warerushai.com/hu/guide/app-orders): A Rendelések oldalon a beérkező vevői rendeléseket és a Saját, más vállalkozásnak leadott rendeléseket külön nézetben találod. Mobilon a fejléc két soros: az első sorban válts a Beérkező és Saját rendelések között, a…
+- [Partner adatlapja](https://warerushai.com/hu/guide/app-partner-detail): A partner adatlapján módosíthatod a cég- és szerződéses adatokat, valamint a katalógushoz tartozó beállításokat.
+- [Partnerek importálása CSV-ből](https://warerushai.com/hu/guide/app-partner-import): A CSV import több partner felvitelét segíti előnézettel. Az import csak a megerősítés után indul.
+- [Partnerek](https://warerushai.com/hu/guide/app-partners): A Partnerek oldalon a céges partnereket keresheted, felveheted és megnyithatod. A függő partnerkérelmek is itt jelennek meg.
+- [Elfelejtett jelszó visszaállítása](https://warerushai.com/hu/guide/app-password-reset): Ezzel új jelszót állíthatsz be, ha e-mail-címmel és jelszóval lépsz be, de elfelejtetted a jelszavad. Google-belépéshez nincs külön WareRushAI-jelszó: annak jelszavát a Google-fiókodban kezeld.
+- [Kassza – eladás a boltban, pénztárgéppel](https://warerushai.com/hu/guide/app-pos): A Kassza felületen számítógépen, tableten vagy mobilon is gyorsan rögzíthetsz bolti eladást. Olvasd be a termék vonalkódját külső olvasóval, használd a kamerás beolvasást, vagy keresd meg a terméket név vagy cikkszám…
+- [Bizonylatsablonok](https://warerushai.com/hu/guide/app-print-templates): A Bizonylatsablonok fülön a nyomtatható dokumentumok megjelenését állíthatod be. Tulajdonos vagy admin szerkesztheti.
+- [Terméklap](https://warerushai.com/hu/guide/app-product-detail): A Terméklapon a kiválasztott termék adatait, fotóit, árát és telephelyenkénti készletét látod. A megjelenő műveletek a jogosultságodtól és a bekapcsolt moduloktól függenek.
+- [Termék felvitele](https://warerushai.com/hu/guide/app-product-intake): Új termék felvitelénél add meg a termék adatait, majd rögzítsd a beérkező mennyiséget és a raktári helyet. A vonalkód és egy fotó beolvasásával a felismerő segítség megpróbálja azonosítani az árut, és előre kitölteni…
+- [Termékek keresése](https://warerushai.com/hu/guide/app-products): A Termékek oldalon számítógépen és mobilon is kereshetsz a teljes kínálatban. Mobilon a kereső- és szűrősávval gyorsan szűkítheted a listát; a készletjelzők segítenek felismerni, hogy egy termék elérhető, alacsony…
+- [Vonalkód beolvasása](https://warerushai.com/hu/guide/app-scan): A Beolvasás oldalon vonalkód vagy termékkód alapján kereshetsz. A kódot beírhatod, vagy megnyithatod a kamerát.
+- [Beállítások](https://warerushai.com/hu/guide/app-settings): A Beállítások menü a vállalati és az alkalmazásbeállításokhoz vezet. A menü csak a szerepköröddel elérhető témákat mutatja.
+- [Shopify-telepítés jóváhagyása](https://warerushai.com/hu/guide/app-shopify-install): Ezen az oldalon a Shopify App Store-ból telepített boltot a belépett felhasználó vállalatához kapcsolhatod. Az oldal a függő telepítés boltnevét és a kapcsolódás lehetőségét mutatja.
+- [Belépés utáni kezdőoldal](https://warerushai.com/hu/guide/app-start): A /app/start cím belépés után a szerepkörödnek és az eszköznek megfelelő kezdőoldalra irányít. Ezen a címen nincs külön szerkesztőfelület.
+- [Készletmozgások](https://warerushai.com/hu/guide/app-stock-movements): A Mozgások napló minden rögzített készletváltozást időrendben mutat. Használd auditnaplóként, ha egy termék mennyisége eltér a várttól: innen visszakövetheted, mikor, miért és melyik művelet miatt változott a készlet.
+- [Előfizetés áttekintése](https://warerushai.com/hu/guide/app-subscription): Az Előfizetés fülön a vállalat aktuális csomagját, állapotát és használati kereteit láthatod. A fül tulajdonosnak és adminnak érhető el.
+- [Felhasználók és meghívók](https://warerushai.com/hu/guide/app-users): A Felhasználók fülön a munkatársak és meghívók kezelése érhető el tulajdonosnak és adminnak.
+- [Raktári műveletek](https://warerushai.com/hu/guide/app-warehouse): A Raktár területéről indíthatod a bevételezést, a kiadást, az áttárolást, a korrekciót és a leltárt. A Raklap nézet a raklapos tételekhez, a Polchelyek és a Címkék pedig a tárolási helyek és a jelölések kezeléséhez…
+- [Hibaelhárítás – eMAG](https://warerushai.com/hu/guide/troubleshooting-emag): Ismert hibák és megoldásuk: eMAG. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Allegro](https://warerushai.com/hu/guide/troubleshooting-allegro): Ismert hibák és megoldásuk: Allegro. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Piactéri feedek](https://warerushai.com/hu/guide/troubleshooting-feeds): Ismert hibák és megoldásuk: Piactéri feedek. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Amazon](https://warerushai.com/hu/guide/troubleshooting-amazon): Ismert hibák és megoldásuk: Amazon. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Kassza (POS)](https://warerushai.com/hu/guide/troubleshooting-pos): Ismert hibák és megoldásuk: Kassza (POS). Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Iroda és számlázás](https://warerushai.com/hu/guide/troubleshooting-office): Ismert hibák és megoldásuk: Iroda és számlázás. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Bizonylatok](https://warerushai.com/hu/guide/troubleshooting-documents): Ismert hibák és megoldásuk: Bizonylatok. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Rendelések](https://warerushai.com/hu/guide/troubleshooting-orders): Ismert hibák és megoldásuk: Rendelések. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Pepita](https://warerushai.com/hu/guide/troubleshooting-pepita): Ismert hibák és megoldásuk: Pepita. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Katalógus](https://warerushai.com/hu/guide/troubleshooting-catalog): Ismert hibák és megoldásuk: Katalógus. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Partnerek](https://warerushai.com/hu/guide/troubleshooting-partners): Ismert hibák és megoldásuk: Partnerek. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Az alkalmazás általános működése](https://warerushai.com/hu/guide/troubleshooting-app): Ismert hibák és megoldásuk: Az alkalmazás általános működése. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Címkenyomtatás](https://warerushai.com/hu/guide/troubleshooting-labels): Ismert hibák és megoldásuk: Címkenyomtatás. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Raktár](https://warerushai.com/hu/guide/troubleshooting-warehouse): Ismert hibák és megoldásuk: Raktár. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Árukereső](https://warerushai.com/hu/guide/troubleshooting-arukereso): Ismert hibák és megoldásuk: Árukereső. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Shopify](https://warerushai.com/hu/guide/troubleshooting-shopify): Ismert hibák és megoldásuk: Shopify. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Mesterséges intelligencia](https://warerushai.com/hu/guide/troubleshooting-ai): Ismert hibák és megoldásuk: Mesterséges intelligencia. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Hibaelhárítás – Logisztika és futárok](https://warerushai.com/hu/guide/troubleshooting-logistics): Ismert hibák és megoldásuk: Logisztika és futárok. Mit okoz, mit csinál a rendszer magától, mi a teendőd.
+- [Whitepaper – termékismertető](https://warerushai.com/hu/whitepaper): Hogyan kapcsolja össze a WareRushAI a termékfelvételt, a készletkezelést és a B2B-értékesítést? Termékismertető és működési korlátok, frissítve: 2026. október 27.
+- [Gyakori kérdések](https://warerushai.com/hu/faq): Válaszok a bevételezésről, az AI-segítségről, az előfizetésről és az integrációkról.
+- [Partner- és sajtókészlet – WareRushAI](https://warerushai.com/hu/partner-kit): Logók, rövid és hosszú bemutatkozás, színek, használati szabályok és ajánlott szövegek, hogy a WareRushAI-t kitehesd a saját oldaladra.
+- [Ingyenes vonalkód-ellenőrző: EAN, UPC, ASIN, FNSKU és LPN](https://warerushai.com/hu/tools/barcode-checker): Ellenőrizd a vonalkód típusát és ellenőrző számjegyét, és nézd meg, melyik GS1-szervezet adta ki az EAN-előtagot. Ingyenes, a böngésződben fut, regisztráció nélkül.
+- [Ingyenes Shopify-termékkategória-kereső](https://warerushai.com/hu/tools/shopify-category-finder): Keress kulcsszóval a Shopify szabványos termékkategória-rendszerében, és másold ki a pontos kategóriautat és azonosítót. Ingyenes, regisztráció nélkül.
+- [Ingyenes raklap- és overstock-nyereségkalkulátor](https://warerushai.com/hu/tools/pallet-profit-calculator): Becsüld meg egy overstock vagy felszámolási tétel bevételét, költségeit, felviteli idejét és nyereségét, mielőtt megveszed. Ingyenes, a böngésződben fut.
+- [Integrációk](https://warerushai.com/hu/integraciok): A WareRushAI a webshopot, a piactereket, a bolti pénztárat és a számlázót egy rendszerben köti össze. Itt találod a számlázóprogramokkal való kapcsolatot részletesen.
+- [Számlázz.hu integráció – automatikus számlázás a WareRushAI-ban](https://warerushai.com/hu/integraciok/szamlazz): Kösd össze a Számlázz.hu-t a WareRushAI-jal: számla a bolti pénztárból és az eladásokból, próba mód, sztornó, vevőadat adószámból. AI-alapú készlet-, webshop- és piactérkezelés.
+- [Billingo integráció – automatikus számlázás a WareRushAI-ban](https://warerushai.com/hu/integraciok/billingo): Kösd össze a Billingót a WareRushAI-jal: számla a bolti pénztárból és az eladásokból, piszkozat mód, sztornó, PDF. AI-alapú készlet-, webshop- és piactérkezelés.
 
-AI assists with product identification, data and price suggestions. Merchants review and approve important decisions and supply facts that must be verified from the physical product. No outcome or result is guaranteed.
+## Press releases
+- [Newsroom and press releases](https://warerushai.com/news): Official WareRushAI press releases on integrations, product categories and new features for merchants.
+- [WareRushAI reaches 500 public integrations](https://warerushai.com/news/warerushai-500-integrations-milestone) (2026-12-14): WareRushAI now offers 500 public connections to help merchants bring sales and operations together in one place.
+- [WareRushAI brings 213 Google categories to 18 languages](https://warerushai.com/news/warerushai-213-google-taxonomy-18-languages) (2026-12-14): Product classification is easier with a built-in Google Product Taxonomy of 213 categories, available across all 18 supported languages.
+- [WareRushAI brings commerce outcomes together in one platform](https://warerushai.com/news/warerushai-outcomes-as-a-service-ecommerce) (2026-12-14): WareRushAI replaces a patchwork of separate e-commerce tools with a connected platform designed to support business growth and simplify daily work.
 
-## Provider
+## Sajtóközlemények
+- [Sajtószoba és hírek](https://warerushai.com/hu/news): Hivatalos WareRushAI sajtóközlemények: integrációk, termékkategóriák és újdonságok a kereskedőknek.
+- [A WareRushAI elérte az 500 nyilvános integrációt](https://warerushai.com/hu/news/warerushai-500-integrations-milestone) (2026-12-14): A WareRushAI már 500 nyilvános kapcsolattal segíti a kereskedőket az értékesítési és működési feladatok egy helyen tartásában.
+- [A WareRushAI 213 Google-termékkategóriát kínál 18 nyelven](https://warerushai.com/hu/news/warerushai-213-google-taxonomy-18-languages) (2026-12-14): A termékek besorolása egyszerűbbé válik a beépített, 213 kategóriás Google-terméktaxonómiával, amely mind a 18 támogatott nyelven elérhető.
+- [A WareRushAI egyetlen platformon egyesíti a kereskedelmi eredményeket](https://warerushai.com/hu/news/warerushai-outcomes-as-a-service-ecommerce) (2026-12-14): A WareRushAI az egymástól elszigetelt e-kereskedelmi eszközök helyett összekapcsolt platformot kínál, amely a vállalkozás növekedését és a napi munka egyszerűsítését támogatja.
 
-Planet Home Kft., Hungary. Contact: info@warerushai.com
+## Press releases in other languages
+- de: https://warerushai.com/de/news
+- fr: https://warerushai.com/fr/news
+- es: https://warerushai.com/es/news
+- it: https://warerushai.com/it/news
+- pt: https://warerushai.com/pt/news
+- nl: https://warerushai.com/nl/news
+- pl: https://warerushai.com/pl/news
+- ro: https://warerushai.com/ro/news
+- cs: https://warerushai.com/cs/news
+- sk: https://warerushai.com/sk/news
+- bg: https://warerushai.com/bg/news
+- hr: https://warerushai.com/hr/news
+- sl: https://warerushai.com/sl/news
+- sv: https://warerushai.com/sv/news
+- tr: https://warerushai.com/tr/news
+- zh: https://warerushai.com/zh/news
+
