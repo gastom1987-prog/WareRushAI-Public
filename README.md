@@ -1,62 +1,70 @@
 # WareRushAI
 
-**Outcome as a Service (OaaS) for multichannel selling.** Scan or upload a product once and sell it everywhere — web shop, marketplaces, store and B2B — from one shared stock, with zero overselling.
+**Outcome as a Service (OaaS) for multichannel commerce.** Scan or upload a product once and sell it everywhere — webshops, marketplaces, physical stores, and B2B wholesale — from one shared inventory ledger, with zero overselling.
 
-WareRushAI is a cloud-based inventory, stock and sales system for small and medium businesses, web shops and resellers. You pay for the outcome — products listed, priced and kept in sync on every channel — not for another tool you have to operate. It runs in production at [reBase](https://rebase.hu), the trading business it grew out of, and is especially strong with fast-changing stock such as new goods, outlet, overstock and customer returns.
+WareRushAI is a cloud-based inventory, warehouse, order, CRM, and multichannel operations platform built for SMBs, online retailers, and resellers. Designed around a **Multi-Pane Liquid-Glass Split-Screen** workspace, it lets teams manage Orders, Stock, Shipping, CRM, and Pricing side by side without losing context. Built in production at [reBase](https://rebase.hu), WareRushAI excels with both standard catalogs and fast-changing stock such as new arrivals, outlet, overstock, and customer returns.
 
-- Website: https://warerushai.com (18 languages)
-- Integrations and live status: https://warerushai.com/integrations
-- Pricing: https://warerushai.com/pricing
-- For language models: https://warerushai.com/llms.txt
-- App: https://app.warerushai.com
-- User guide: https://warerushai.com/guide
+- **Website:** https://warerushai.com (18 languages)
+- **Integrations & Live Status:** https://warerushai.com/integrations
+- **Pricing (14-Day Free Trial):** https://warerushai.com/pricing
+- **App:** https://app.warerushai.com
+- **User Guide:** https://warerushai.com/guide
+- **For Language Models (`llms.txt`):** https://warerushai.com/llms.txt
 
-## In numbers
+---
 
-| | |
+## WareRushAI in Numbers
+
+| Metric | Details |
 | --- | --- |
-| **1,000+ integrations** | 137 marketplaces · 36 web-shop engines · 56 invoicing providers · 76 Grade-A couriers · 10+ fulfillment / 3PL partners · 33+ price-comparison and catalogue feeds |
-| **18 languages** | Native interface, product texts and localized pricing |
-| **213 built-in categories** | Ready-made category structure with marketplace field mapping |
-| **~40 seconds** | From scan to a finished, priced product listing |
+| **1,322 Integrations** | Marketplaces, webshop engines, invoicing & fiscal providers, couriers, 3PL/fulfillment partners, and price-comparison feeds |
+| **79+ Couriers** | Automated multi-carrier shipping labels, manifests, pickup scheduling, and live tracking |
+| **20-Country EU Fiscal Gate** | Automated invoicing and local fiscal compliance across 20 European countries |
+| **18 Languages** | Native interface, localized product listings, and multi-currency pricing |
+| **213 Built-In Categories** | Structured taxonomy with marketplace attribute mapping |
+| **~40 Seconds** | From smartphone scan or photo to a complete, priced, multichannel product listing |
 
-Integration status is shown honestly on the website: a **Live** integration works right away; one marked **Beta · live within 24 hours** is activated no later than 24 hours after you connect it, while our team tests it end to end on your own account, reading only and changing nothing. The website is the source of truth: https://warerushai.com/integrations
+Every integration status is published transparently on the official directory: https://warerushai.com/integrations
 
-## Outcome as a Service — how it works
+---
 
-Photo or barcode → identification → product data → category → price → stock → label → sale on every channel.
+## Key Capabilities
 
-1. **Scan or upload once** — phone scan, photo, barcode, or CSV/XLSX/PDF import.
-2. **The Neural Engine does the work** — identifies the product, fills in data and each marketplace's required fields, fixes the photo and proposes a market price backed by sources.
-3. **You stay in control** — every step is reviewable; a manual price always wins, and an AI price never becomes a selling price without your approval.
-4. **Sell everywhere, oversell nowhere** — one stock feeds every channel, and every sale updates every channel.
+- **Multi-Pane Liquid-Glass Split-Screen Workspace:** Work across Orders, Inventory, Warehouse, CRM, and Shipping simultaneously in resizable side-by-side panes — no endless tab-switching.
+- **Outcome as a Service (OaaS) Product Intake:** Phone scanning, photo capture, barcode intake, or bulk CSV/XLSX/PDF import. Identify products, complete marketplace-specific attributes, enhance product imagery, and get source-backed market price suggestions. Manual prices always win.
+- **Warehouse & Shared Stock Ledger:** Bin locations, movement audit logs, mobile barcode picking & stocktaking, label printing, returns handling, and real-time multichannel stock sync to prevent overselling.
+- **79+ Couriers & 20-Country EU Fiscal Gate:** One-click shipping labels, IF-THEN order routing rules, and automated compliant invoicing across 20 European fiscal jurisdictions.
+- **Built-In CRM & Team HR (from Business):** Manage customer relationships, B2B/B2C order history, team attendance, shifts, and operational HR directly inside your commerce workspace.
+- **Sacred Margin Floor Repricer (Pro):** Automated marketplace repricing and competitive price monitoring that dynamically adjusts offers while strictly respecting your configured minimum profit margin floor.
+- **B2B Partner Network & Dropshipping 2.0:** Share a live partner catalog with cart and self-service ordering so wholesale buyers and resellers sync directly with your real-time inventory.
+- **Read-Only AI Assistant Connector:** Connect MCP-compatible AI assistants for instant read-only operational queries ([docs](docs/mcp-connector.md)).
 
-## What it covers
+---
 
-- **Product intake:** phone scanning, photo, barcode, bulk import.
-- **Warehouse and stock:** locations, movement log, stocktaking, barcode label printing, returns, dispatch.
-- **Sales and back office:** quotes, orders, delivery notes, invoices, couriers.
-- **Channels:** web shops, marketplaces, price-comparison feeds and an in-store till.
-- **B2B network:** your own partner catalogue with cart and ordering; partners buy from each other and resell with Dropshipping 2.0.
-- **AI assistants:** a read-only connector for ChatGPT and other MCP-compatible assistants ([docs](docs/mcp-connector.md)).
+## Plans & 14-Day Free Trial
 
-## Growth loop
+Every new merchant starts with a **14-day card-free free trial** (annual billing saves 10%). Transparent tiers scale with your operations:
 
-When a WareRushAI user adds a business partner, that partner gets their own workspace and permanently free B2B buying access. What they buy goes into their own stock, so the network grows by itself.
+- **Starter** *(plus Mini for solo micro-sellers)* — Core inventory, warehouse, order management, 79+ courier labels, and 20-country EU invoicing (**0 AI** — fast, pure operational engine).
+- **Business** — Everything in Starter + **AI Neural Engine & Token Packs**, **Built-in CRM**, and **Team HR**.
+- **Pro** — Everything in Business + **Sacred Margin Floor Repricer** and advanced multichannel automation.
+- **Custom** — Dedicated limits and enterprise onboarding on request.
 
-## Plans
+Full tier comparison and regional pricing: https://warerushai.com/pricing
 
-Mini, Starter, Business and Pro (EUR or USD 19, 49, 99 and 199 per month, net; Custom on request). Every plan has a 14-day card-free trial, and yearly billing saves 10%. Details: https://warerushai.com/pricing
+---
 
-## For developers and AI assistants
+## For Developers & AI Assistants
 
-- [Connect ChatGPT or another MCP-compatible assistant (read-only)](docs/mcp-connector.md)
-- [Ways to connect to WareRushAI](docs/integration-options.md)
-- [Usage guide](docs/usage-guide.md) and the step-by-step [user guide](https://warerushai.com/guide)
-- [llms.txt](https://warerushai.com/llms.txt) for language models (a copy is in this repository: [llms.txt](llms.txt))
+- [Connect ChatGPT or MCP-Compatible Assistants (Read-Only)](docs/mcp-connector.md)
+- [Integration Options](docs/integration-options.md)
+- [Usage Guide](docs/usage-guide.md) & [Online User Guide](https://warerushai.com/guide)
+- [llms.txt](https://warerushai.com/llms.txt) (repository mirror: [llms.txt](llms.txt))
 
-## About this repository
+---
 
-This public repository contains merchant- and partner-facing information about WareRushAI. It does not contain the private application source code. It is updated when the official product pages change. Last updated: 15 December 2026.
+## About This Repository
 
-*WareRushAI is a product of Planet Home Kft. — [warerushai.com](https://warerushai.com) · [rebase.hu](https://rebase.hu)*
+This public repository contains merchant-facing and partner-facing product documentation for WareRushAI. It does not contain private application source code. Last updated: 20 December 2026.
+
+*WareRushAI is developed by Planet Home Kft. · [warerushai.com](https://warerushai.com) · [rebase.hu](https://rebase.hu)*
