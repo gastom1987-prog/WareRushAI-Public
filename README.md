@@ -1,4 +1,6 @@
 # WareRushAI
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gastom1987-prog-warerushai-public-2eb943b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gastom1987-prog-warerushai-public-2eb943b9)
+
 
 **Outcome as a Service (OaaS) for multichannel commerce.** Scan or upload a product once and sell it everywhere — webshops, marketplaces, physical stores, and B2B wholesale — from one shared inventory ledger, with zero overselling.
 
