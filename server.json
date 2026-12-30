@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.warerushai/warerushai",
+  "title": "WareRushAI",
+  "description": "Read-only MCP for WareRushAI: catalog, warehouses, inventory, listing issues, and open orders.",
+  "version": "0.3.0",
+  "websiteUrl": "https://warerushai.com/guide/developers-mcp-connector",
+  "icons": [
+    {
+      "src": "https://warerushai.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://warerushai.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.warerushai.com/mcp"
+    }
+  ]
+}
