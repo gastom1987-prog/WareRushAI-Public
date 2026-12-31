@@ -1,0 +1,29 @@
+{
+  "name": "warerushai/mcp-client",
+  "description": "Official PHP MCP client & metadata for WareRushAI — AI-native European e-commerce ERP, WMS, and WRA B2B Wholesale Marketplace",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://warerushai.com",
+  "keywords": [
+    "warerushai",
+    "mcp",
+    "ecommerce",
+    "erp",
+    "wms",
+    "b2b",
+    "marketplace"
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "WareRushAI\\": "php/src/"
+    }
+  },
+  "support": {
+    "docs": "https://warerushai.com/guide/developers-mcp-connector",
+    "source": "https://github.com/gastom1987-prog/WareRushAI-Public",
+    "issues": "https://github.com/gastom1987-prog/WareRushAI-Public/issues"
+  }
+}

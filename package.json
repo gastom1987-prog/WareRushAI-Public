@@ -1,0 +1,25 @@
+{
+  "name": "warerushai-mcp-client",
+  "version": "0.2.0",
+  "description": "Official JavaScript/ESM MCP client & metadata for WareRushAI — AI-native European e-commerce ERP, WMS, and WRA B2B Wholesale Marketplace",
+  "type": "module",
+  "main": "./js/index.mjs",
+  "exports": {
+    ".": "./js/index.mjs"
+  },
+  "homepage": "https://warerushai.com",
+  "repository": "https://github.com/gastom1987-prog/WareRushAI-Public",
+  "license": "MIT",
+  "keywords": [
+    "warerushai",
+    "mcp",
+    "ecommerce",
+    "erp",
+    "wms",
+    "b2b",
+    "marketplace"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
